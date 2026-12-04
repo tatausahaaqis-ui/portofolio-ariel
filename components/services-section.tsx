@@ -217,7 +217,7 @@ export function ServicesSection() {
             </p>
           </div>
           <Link
-            href="/tools"
+            href="/showcase#tools"
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-primary text-primary-foreground text-sm font-medium whitespace-nowrap stabilo-btn"
           >
             {language === "id" ? "Buka Tools Gratis" : "Open Free Tools"}

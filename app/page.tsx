@@ -5,16 +5,36 @@ import { Navbar } from "@/components/navbar"
 import { HeroSection } from "@/components/hero-section"
 import { TimelineSection } from "@/components/timeline-section"
 import { TechStackSection } from "@/components/tech-stack-section"
-import { ProjectsSection } from "@/components/projects-section"
-import { ServicesSection } from "@/components/services-section"
 import { ContactSection } from "@/components/contact-section"
 import { Footer } from "@/components/footer"
 import { AdminDashboard } from "@/components/admin-dashboard"
 import { FloatingCodeBg } from "@/components/floating-code-bg"
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Muhammad Khairil Zibran",
+  url: "https://portofolio-khairi.vercel.app",
+  jobTitle: "Software Developer & IT Professional",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Bogor",
+    addressRegion: "Jawa Barat",
+    addressCountry: "ID",
+  },
+  sameAs: [
+    "https://www.instagram.com/mkz_khairi",
+    "https://www.tiktok.com/@khairi_mkz",
+  ],
+}
+
 export default function Home() {
   return (
     <PortfolioProvider>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <div className="relative min-h-screen bg-background">
         <FloatingCodeBg />
         <Navbar />
@@ -22,8 +42,6 @@ export default function Home() {
           <HeroSection />
           <TimelineSection />
           <TechStackSection />
-          <ServicesSection />
-          <ProjectsSection />
           <ContactSection />
         </main>
         <Footer />

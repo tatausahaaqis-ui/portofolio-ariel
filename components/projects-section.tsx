@@ -32,7 +32,7 @@ export function ProjectsSection() {
                     <Layers className="w-5 h-5" />
                   </div>
                   <span className="text-xs font-mono text-muted-foreground">
-                    Project {String(index + 1).padStart(2, "0")}
+                    {language === "id" ? "Karya" : "Work"} {String(index + 1).padStart(2, "0")}
                   </span>
                 </div>
                 <ExternalLink className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />

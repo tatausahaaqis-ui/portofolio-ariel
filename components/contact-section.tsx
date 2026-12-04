@@ -98,7 +98,7 @@ export function ContactSection() {
               <div>
                 <p className="text-xs text-muted-foreground mb-1">TikTok</p>
                 <p className="text-foreground group-hover:text-primary transition-colors">
-                  @bocah_argus
+                  @khairi_mkz
                 </p>
               </div>
             </a>

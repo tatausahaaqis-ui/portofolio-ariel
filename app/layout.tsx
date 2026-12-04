@@ -16,23 +16,44 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Muhammad Khairil Zibran | IT Professional & Full-Stack Developer',
-  description: 'Portfolio of Muhammad Khairil Zibran - IT Professional & Full-Stack Developer specializing in IoT systems, web development, and systems automation based in Bogor, Indonesia.',
-  keywords: ['Full-Stack Developer', 'IoT', 'React', 'Next.js', 'Indonesia', 'Portfolio', 'Muhammad Khairil Zibran'],
-  authors: [{ name: 'Muhammad Khairil Zibran' }],
+  metadataBase: new URL('https://portofolio-khairi.vercel.app'),
+  title: {
+    default: 'Muhammad Khairil Zibran | Software Developer & Jasa Website UMKM',
+    template: '%s | Muhammad Khairil Zibran',
+  },
+  description: 'Portofolio resmi Muhammad Khairil Zibran - Software Developer & Full-Stack IT Professional di Bogor. Melayani jasa pembuatan website UMKM mulai Rp 150rb, sistem IoT/RFID, dan tools bisnis gratis.',
+  keywords: [
+    'Muhammad Khairil Zibran',
+    'Software Developer Bogor',
+    'Jasa Pembuatan Website UMKM',
+    'Jasa Website 150rb',
+    'Full-Stack Developer Indonesia',
+    'IoT RFID ESP32',
+    'Next.js Developer',
+    'Portfolio',
+  ],
+  authors: [{ name: 'Muhammad Khairil Zibran', url: 'https://portofolio-khairi.vercel.app' }],
   creator: 'Muhammad Khairil Zibran',
+  alternates: {
+    canonical: '/',
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
   openGraph: {
     type: 'website',
     locale: 'id_ID',
     alternateLocale: 'en_US',
-    title: 'Muhammad Khairil Zibran | IT Professional & Full-Stack Developer',
-    description: 'Portfolio showcasing innovative digital solutions, IoT systems, and web development projects.',
+    url: 'https://portofolio-khairi.vercel.app',
+    title: 'Muhammad Khairil Zibran | Software Developer & Jasa Website UMKM',
+    description: 'Software Developer, Jasa Website UMKM mulai Rp 150rb, Tools Gratis Seller, dan Karya Digital oleh Muhammad Khairil Zibran.',
     siteName: 'MKZ Portfolio',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Muhammad Khairil Zibran | IT Professional & Full-Stack Developer',
-    description: 'Portfolio showcasing innovative digital solutions, IoT systems, and web development projects.',
+    title: 'Muhammad Khairil Zibran | Software Developer & Jasa Website UMKM',
+    description: 'Software Developer, Jasa Website UMKM mulai Rp 150rb, Tools Gratis Seller, dan Karya Digital.',
   },
   icons: {
     icon: [

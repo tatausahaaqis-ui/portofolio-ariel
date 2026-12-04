@@ -62,8 +62,8 @@ const defaultData: PortfolioData = {
     en: "IT Professional & Full-Stack Developer"
   },
   status: {
-    id: "Saat ini aktif bekerja sebagai Staf Tata Usaha & Mahasiswa IT Aktif",
-    en: "Currently working as School Administrator & Active IT Student"
+    id: "Software Developer (Yayasan Am Badar) • Staf Tata Usaha • Mahasiswa IT Aktif",
+    en: "Software Developer (Yayasan Am Badar) • School Administrator • Active IT Student"
   },
   profileImage: "https://images.weserv.nl/?url=drive.google.com/uc?id=1us8k56NN_QOe-3q8RLN0NfvRysVISlJD",
   cvLink: "https://drive.google.com/file/d/15Tkh6t2Oqe-wNhfUVP3iuA4QAzNdVrRn/view?usp=drive_link",
@@ -78,9 +78,21 @@ const defaultData: PortfolioData = {
   },
   social: {
     instagram: "https://www.instagram.com/mkz_khairi?igsh=MTZkYjhjcW94ejF3NQ==",
-    tiktok: "https://www.tiktok.com/@bocah_argus?_r=1&_t=ZS-96v6DIU0cq5"
+    tiktok: "https://www.tiktok.com/@khairi_mkz?_r=1&_t=ZS-9BwMQJIYnrt"
   },
   timeline: [
+    {
+      id: "0",
+      period: "26 Juni 2026 - 25 Juni 2028",
+      title: {
+        id: "Yayasan Am Badar",
+        en: "Yayasan Am Badar"
+      },
+      description: {
+        id: "Software Developer (Masa Jabatan 2 Tahun). Menjamin keberlangsungan transformasi digital serta kelancaran adopsi teknologi.",
+        en: "Software Developer (2-Year Term). Driving digital transformation and technology adoption."
+      }
+    },
     {
       id: "1",
       period: "2023 - Present",
@@ -196,13 +208,15 @@ const translations = {
     about: "Tentang",
     experience: "Pengalaman",
     services: "Layanan",
-    projects: "Proyek",
+    showcase: "Showcase",
+    projects: "Karya",
+    blog: "Blog",
     tools: "Tools Gratis",
     contact: "Kontak",
     techStack: "Tech Stack",
     timeline: "Timeline",
-    liveProjects: "Proyek Live",
-    visitProject: "Kunjungi",
+    liveProjects: "Karya Pilihan",
+    visitProject: "Lihat Karya",
     email: "Email",
     whatsapp: "WhatsApp",
     address: "Alamat",
@@ -232,13 +246,15 @@ const translations = {
     about: "About",
     experience: "Experience",
     services: "Services",
-    projects: "Projects",
+    showcase: "Showcase",
+    projects: "Works",
+    blog: "Blog",
     tools: "Free Tools",
     contact: "Contact",
     techStack: "Tech Stack",
     timeline: "Timeline",
-    liveProjects: "Live Projects",
-    visitProject: "Visit",
+    liveProjects: "Featured Works",
+    visitProject: "View Work",
     email: "Email",
     whatsapp: "WhatsApp",
     address: "Address",

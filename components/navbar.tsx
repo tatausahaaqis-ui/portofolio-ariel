@@ -14,9 +14,8 @@ export function Navbar() {
   const navLinks = [
     { href: "/#about", label: t("about") },
     { href: "/#experience", label: t("experience") },
-    { href: "/#services", label: t("services") },
-    { href: "/#projects", label: t("projects") },
-    { href: "/tools", label: t("tools") },
+    { href: "/showcase", label: t("showcase") },
+    { href: "/blog", label: t("blog") },
     { href: "/#contact", label: t("contact") }
   ]
 
