@@ -195,7 +195,9 @@ const translations = {
     allCertificates: "Lihat Sertifikat",
     about: "Tentang",
     experience: "Pengalaman",
+    services: "Layanan",
     projects: "Proyek",
+    tools: "Tools Gratis",
     contact: "Kontak",
     techStack: "Tech Stack",
     timeline: "Timeline",
@@ -229,7 +231,9 @@ const translations = {
     allCertificates: "All Certificates",
     about: "About",
     experience: "Experience",
+    services: "Services",
     projects: "Projects",
+    tools: "Free Tools",
     contact: "Contact",
     techStack: "Tech Stack",
     timeline: "Timeline",
@@ -279,7 +283,7 @@ const ADMIN_PASSWORD = "adminzibran"
 
 export function PortfolioProvider({ children }: { children: ReactNode }) {
   const [language, setLanguage] = useState<Language>("id")
-  const [theme, setTheme] = useState<Theme>("dark")
+  const [theme, setTheme] = useState<Theme>("light")
   const [data, setData] = useState<PortfolioData>(defaultData)
   const [isAdmin, setIsAdmin] = useState(false)
   const [mounted, setMounted] = useState(false)

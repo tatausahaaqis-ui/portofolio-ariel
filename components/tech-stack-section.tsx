@@ -18,7 +18,7 @@ export function TechStackSection() {
   const { data, t } = usePortfolio()
 
   return (
-    <section className="py-24 bg-secondary/30">
+    <section className="py-24 bg-secondary/20 backdrop-blur-[2px]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="mb-12 text-center">
@@ -31,7 +31,7 @@ export function TechStackSection() {
           {data.techStack.map((tech) => (
             <span
               key={tech}
-              className={`px-4 py-2 rounded-lg text-sm font-medium border transition-all hover:scale-105 ${
+              className={`px-4 py-2 rounded-lg text-sm font-medium border cursor-default stabilo-btn ${
                 techColors[tech] || "bg-primary/10 text-primary border-primary/20"
               }`}
             >
@@ -42,7 +42,7 @@ export function TechStackSection() {
 
         {/* Decorative Code Block */}
         <div className="mt-16 max-w-2xl mx-auto">
-          <div className="bg-card border border-border rounded-lg overflow-hidden">
+          <div className="bg-card border border-border rounded-lg overflow-hidden card-glow">
             <div className="flex items-center gap-2 px-4 py-3 bg-secondary/50 border-b border-border">
               <div className="w-3 h-3 rounded-full bg-red-500/80" />
               <div className="w-3 h-3 rounded-full bg-yellow-500/80" />

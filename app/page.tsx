@@ -6,19 +6,23 @@ import { HeroSection } from "@/components/hero-section"
 import { TimelineSection } from "@/components/timeline-section"
 import { TechStackSection } from "@/components/tech-stack-section"
 import { ProjectsSection } from "@/components/projects-section"
+import { ServicesSection } from "@/components/services-section"
 import { ContactSection } from "@/components/contact-section"
 import { Footer } from "@/components/footer"
 import { AdminDashboard } from "@/components/admin-dashboard"
+import { FloatingCodeBg } from "@/components/floating-code-bg"
 
 export default function Home() {
   return (
     <PortfolioProvider>
-      <div className="min-h-screen bg-background">
+      <div className="relative min-h-screen bg-background">
+        <FloatingCodeBg />
         <Navbar />
-        <main>
+        <main className="relative z-10">
           <HeroSection />
           <TimelineSection />
           <TechStackSection />
+          <ServicesSection />
           <ProjectsSection />
           <ContactSection />
         </main>

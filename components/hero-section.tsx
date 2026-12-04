@@ -46,9 +46,9 @@ export function HeroSection() {
           {/* Text Content */}
           <div className="lg:col-span-3 space-y-6">
             {/* Status Badge */}
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary/10 border border-primary/20">
-              <span className="w-2.5 h-2.5 rounded-full bg-primary status-pulse" />
-              <span className="text-sm text-foreground/80">{statusText}</span>
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-panel">
+              <span className="w-2.5 h-2.5 rounded-full bg-[#39ff14] status-pulse" />
+              <span className="text-sm text-foreground/85">{statusText}</span>
             </div>
 
             {/* Name */}
@@ -79,7 +79,7 @@ export function HeroSection() {
                 href={data.cvLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-primary text-primary-foreground font-medium hover:opacity-90 transition-opacity"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-primary text-primary-foreground font-medium stabilo-btn"
               >
                 <Download className="w-4 h-4" />
                 {t("downloadCV")}
@@ -88,7 +88,7 @@ export function HeroSection() {
                 href={data.certificatesLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-border bg-background hover:bg-secondary text-foreground font-medium transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg glass-panel text-foreground font-medium stabilo-btn"
               >
                 <Award className="w-4 h-4" />
                 {t("allCertificates")}

@@ -1,6 +1,7 @@
 "use client"
 
 import { useState } from "react"
+import Link from "next/link"
 import { usePortfolio } from "@/lib/portfolio-context"
 import { Moon, Sun, Globe, Terminal, Menu, X } from "lucide-react"
 import { LoginModal } from "./login-modal"
@@ -11,33 +12,35 @@ export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
 
   const navLinks = [
-    { href: "#about", label: t("about") },
-    { href: "#experience", label: t("experience") },
-    { href: "#projects", label: t("projects") },
-    { href: "#contact", label: t("contact") }
+    { href: "/#about", label: t("about") },
+    { href: "/#experience", label: t("experience") },
+    { href: "/#services", label: t("services") },
+    { href: "/#projects", label: t("projects") },
+    { href: "/tools", label: t("tools") },
+    { href: "/#contact", label: t("contact") }
   ]
 
   return (
     <>
-      <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
+      <nav className="fixed top-0 left-0 right-0 z-50 bg-background/60 backdrop-blur-xl border-b border-border/70">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
-            <a href="#" className="flex items-center gap-2 text-primary font-mono text-sm font-medium">
+            <Link href="/" className="flex items-center gap-2 text-primary font-mono text-sm font-medium">
               <Terminal className="w-5 h-5" />
               <span className="hidden sm:inline">MKZ</span>
-            </a>
+            </Link>
 
             {/* Desktop Navigation */}
             <div className="hidden md:flex items-center gap-6">
               {navLinks.map((link) => (
-                <a
+                <Link
                   key={link.href}
                   href={link.href}
-                  className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+                  className="px-2.5 py-1.5 rounded-md text-sm text-muted-foreground stabilo-btn"
                 >
                   {link.label}
-                </a>
+                </Link>
               ))}
             </div>
 
@@ -46,7 +49,7 @@ export function Navbar() {
               {/* Language Switcher */}
               <button
                 onClick={() => setLanguage(language === "id" ? "en" : "id")}
-                className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-md text-sm text-muted-foreground hover:text-foreground hover:bg-secondary transition-colors"
+                className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-md text-sm text-muted-foreground stabilo-btn cursor-pointer"
                 title={language === "id" ? "Switch to English" : "Ganti ke Bahasa Indonesia"}
               >
                 <Globe className="w-4 h-4" />
@@ -56,7 +59,7 @@ export function Navbar() {
               {/* Theme Switcher */}
               <button
                 onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-                className="p-2 rounded-md text-muted-foreground hover:text-foreground hover:bg-secondary transition-colors"
+                className="p-2 rounded-md text-muted-foreground stabilo-btn cursor-pointer"
                 title={theme === "dark" ? t("lightMode") : t("darkMode")}
               >
                 {theme === "dark" ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
@@ -66,14 +69,14 @@ export function Navbar() {
               {isAdmin ? (
                 <button
                   onClick={logout}
-                  className="px-3 py-1.5 rounded-md text-xs font-mono bg-primary text-primary-foreground hover:opacity-90 transition-opacity"
+                  className="px-3 py-1.5 rounded-md text-xs font-mono bg-primary text-primary-foreground stabilo-btn cursor-pointer"
                 >
                   {t("logout")}
                 </button>
               ) : (
                 <button
                   onClick={() => setShowLoginModal(true)}
-                  className="px-3 py-1.5 rounded-md text-xs font-mono text-muted-foreground hover:text-primary hover:bg-secondary transition-colors"
+                  className="px-3 py-1.5 rounded-md text-xs font-mono text-muted-foreground stabilo-btn cursor-pointer"
                 >
                   {t("adminLogin")}
                 </button>
@@ -94,14 +97,14 @@ export function Navbar() {
             <div className="md:hidden py-4 border-t border-border">
               <div className="flex flex-col gap-2">
                 {navLinks.map((link) => (
-                  <a
+                  <Link
                     key={link.href}
                     href={link.href}
                     onClick={() => setMobileMenuOpen(false)}
                     className="px-4 py-2 text-sm text-muted-foreground hover:text-foreground hover:bg-secondary rounded-md transition-colors"
                   >
                     {link.label}
-                  </a>
+                  </Link>
                 ))}
               </div>
             </div>
