@@ -5,6 +5,7 @@ import { PortfolioProvider, usePortfolio } from "@/lib/portfolio-context"
 import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { FloatingCodeBg } from "@/components/floating-code-bg"
+import { FloatingContact } from "@/components/floating-contact"
 import { blogPosts } from "@/lib/blog-posts"
 import { ArrowLeft, ArrowRight, Calendar, Clock, BookOpen } from "lucide-react"
 
@@ -82,6 +83,7 @@ function BlogListInner() {
         </div>
       </main>
       <Footer />
+      <FloatingContact />
     </div>
   )
 }

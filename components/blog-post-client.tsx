@@ -5,6 +5,7 @@ import { PortfolioProvider, usePortfolio } from "@/lib/portfolio-context"
 import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { FloatingCodeBg } from "@/components/floating-code-bg"
+import { FloatingContact } from "@/components/floating-contact"
 import type { BlogPost } from "@/lib/blog-posts"
 import { ArrowLeft, Calendar, Clock, Store } from "lucide-react"
 
@@ -90,6 +91,7 @@ function BlogPostInner({ post }: { post: BlogPost }) {
         </article>
       </main>
       <Footer />
+      <FloatingContact />
     </div>
   )
 }

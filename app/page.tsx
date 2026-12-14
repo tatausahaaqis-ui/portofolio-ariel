@@ -9,6 +9,7 @@ import { ContactSection } from "@/components/contact-section"
 import { Footer } from "@/components/footer"
 import { AdminDashboard } from "@/components/admin-dashboard"
 import { FloatingCodeBg } from "@/components/floating-code-bg"
+import { FloatingContact } from "@/components/floating-contact"
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -45,6 +46,7 @@ export default function Home() {
           <ContactSection />
         </main>
         <Footer />
+        <FloatingContact />
         <AdminDashboard />
       </div>
     </PortfolioProvider>

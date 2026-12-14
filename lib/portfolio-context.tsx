@@ -62,8 +62,8 @@ const defaultData: PortfolioData = {
     en: "IT Professional & Full-Stack Developer"
   },
   status: {
-    id: "Software Developer (Yayasan Am Badar) • Staf Tata Usaha • Mahasiswa IT Aktif",
-    en: "Software Developer (Yayasan Am Badar) • School Administrator • Active IT Student"
+    id: "Software Developer • Guru Multimedia • Mahasiswa IT Aktif",
+    en: "Software Developer • Multimedia Teacher • Active IT Student"
   },
   profileImage: "https://images.weserv.nl/?url=drive.google.com/uc?id=1us8k56NN_QOe-3q8RLN0NfvRysVISlJD",
   cvLink: "https://drive.google.com/file/d/15Tkh6t2Oqe-wNhfUVP3iuA4QAzNdVrRn/view?usp=drive_link",
@@ -83,26 +83,26 @@ const defaultData: PortfolioData = {
   timeline: [
     {
       id: "0",
-      period: "26 Juni 2026 - 25 Juni 2028",
+      period: "2026 - Present",
       title: {
-        id: "Yayasan Am Badar",
-        en: "Yayasan Am Badar"
+        id: "Software Developer",
+        en: "Software Developer"
       },
       description: {
-        id: "Software Developer (Masa Jabatan 2 Tahun). Menjamin keberlangsungan transformasi digital serta kelancaran adopsi teknologi.",
-        en: "Software Developer (2-Year Term). Driving digital transformation and technology adoption."
+        id: "Yayasan Am Badar. Mendukung transformasi digital serta kelancaran adopsi teknologi oleh guru dan karyawan.",
+        en: "Yayasan Am Badar. Supporting digital transformation and technology adoption for teachers and staff."
       }
     },
     {
       id: "1",
-      period: "2023 - Present",
+      period: "2026 - Present",
       title: {
-        id: "SMK Al-Aqsyar",
-        en: "SMK Al-Aqsyar"
+        id: "Guru Multimedia",
+        en: "Multimedia Teacher"
       },
       description: {
-        id: "Staf Tata Usaha (Full-time)",
-        en: "Administration Staff (Full-time)"
+        id: "SMP Al-AqSyar Islamic School Bogor",
+        en: "SMP Al-AqSyar Islamic School Bogor"
       }
     },
     {
@@ -119,18 +119,30 @@ const defaultData: PortfolioData = {
     },
     {
       id: "3",
+      period: "2024 - 2025",
+      title: {
+        id: "SMK Al-AqSyar Islamic School Bogor",
+        en: "SMK Al-AqSyar Islamic School Bogor"
+      },
+      description: {
+        id: "Staf Tata Usaha (Full-time)",
+        en: "Administration Staff (Full-time)"
+      }
+    },
+    {
+      id: "4",
       period: "2020 - 2023",
       title: {
         id: "SMK Al-Aqsyar",
         en: "SMK Al-Aqsyar"
       },
       description: {
-        id: "TKJ. Ketua OSIS (2021-2022). Pemain Futsal & Basket.",
+        id: "Jurusan TKJ. Ketua OSIS (2021-2022). Pemain Futsal & Basket.",
         en: "Computer Network Engineering. Student Council President (2021-2022). Futsal & Basketball player."
       }
     },
     {
-      id: "4",
+      id: "5",
       period: "2022",
       title: {
         id: "PT Ciomas Adisatwa (Japfa Group)",
@@ -298,8 +310,8 @@ const PortfolioContext = createContext<PortfolioContextType | null>(null)
 const ADMIN_PASSWORD = "adminzibran"
 
 // Bump this whenever defaultData changes so stale browser copies are replaced.
-const DATA_STORAGE_KEY = "portfolio-data-v2"
-const LEGACY_DATA_KEYS = ["portfolio-data"]
+const DATA_STORAGE_KEY = "portfolio-data-v3"
+const LEGACY_DATA_KEYS = ["portfolio-data", "portfolio-data-v2"]
 
 export function PortfolioProvider({ children }: { children: ReactNode }) {
   const [language, setLanguage] = useState<Language>("id")

@@ -6,14 +6,15 @@ import { Briefcase, GraduationCap, Building2 } from "lucide-react"
 export function TimelineSection() {
   const { language, data, t } = usePortfolio()
 
-  const getIcon = (title: string) => {
-    if (title.includes("Universitas") || title.includes("University") || title.includes("SMK")) {
-      return <GraduationCap className="w-5 h-5" />
+  const getIcon = (title: string, description: string) => {
+    const text = `${title} ${description}`
+    if (/Developer|Guru|Teacher|Staf|Staff/i.test(text)) {
+      return <Briefcase className="w-5 h-5" />
     }
     if (title.includes("PT") || title.includes("Japfa")) {
       return <Building2 className="w-5 h-5" />
     }
-    return <Briefcase className="w-5 h-5" />
+    return <GraduationCap className="w-5 h-5" />
   }
 
   return (
@@ -35,7 +36,7 @@ export function TimelineSection() {
               <div key={item.id} className="relative pl-12 sm:pl-20">
                 {/* Timeline Dot */}
                 <div className="absolute left-0 sm:left-4 w-8 h-8 rounded-full bg-card border-2 border-primary flex items-center justify-center text-primary">
-                  {getIcon(item.title[language])}
+                  {getIcon(item.title[language], item.description[language])}
                 </div>
 
                 {/* Content Card */}

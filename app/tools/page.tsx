@@ -6,6 +6,7 @@ import { PortfolioProvider, usePortfolio } from "@/lib/portfolio-context"
 import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { FloatingCodeBg } from "@/components/floating-code-bg"
+import { FloatingContact } from "@/components/floating-contact"
 import { Calculator, MessageCircle, Copy, Check, ExternalLink, ArrowLeft, Store } from "lucide-react"
 
 function formatRupiah(value: number): string {
@@ -378,6 +379,7 @@ function ToolsContent() {
         </div>
       </main>
       <Footer />
+      <FloatingContact />
     </div>
   )
 }

@@ -5,6 +5,7 @@ import { PortfolioProvider, usePortfolio } from "@/lib/portfolio-context"
 import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { FloatingCodeBg } from "@/components/floating-code-bg"
+import { FloatingContact } from "@/components/floating-contact"
 import { ServicesSection } from "@/components/services-section"
 import { FreeToolsSection } from "@/components/free-tools-section"
 import { ProjectsSection } from "@/components/projects-section"
@@ -75,6 +76,7 @@ function ShowcaseInner() {
         <ProjectsSection />
       </main>
       <Footer />
+      <FloatingContact />
     </div>
   )
 }
