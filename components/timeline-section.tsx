@@ -1,20 +1,25 @@
 "use client"
 
 import { usePortfolio } from "@/lib/portfolio-context"
-import { Briefcase, GraduationCap, Building2 } from "lucide-react"
+import { Briefcase, GraduationCap, Building2, Code2 } from "lucide-react"
 
 export function TimelineSection() {
   const { language, data, t } = usePortfolio()
 
   const getIcon = (title: string, description: string) => {
-    const text = `${title} ${description}`
-    if (/Developer|Guru|Teacher|Staf|Staff/i.test(text)) {
+    if (title.includes("Software Developer")) {
+      return <Code2 className="w-5 h-5" />
+    }
+    if (description.includes("Guru") || description.includes("Teacher") || description.includes("Tata Usaha") || description.includes("Administration")) {
       return <Briefcase className="w-5 h-5" />
+    }
+    if (title.includes("Universitas") || title.includes("University") || title.includes("SMK")) {
+      return <GraduationCap className="w-5 h-5" />
     }
     if (title.includes("PT") || title.includes("Japfa")) {
       return <Building2 className="w-5 h-5" />
     }
-    return <GraduationCap className="w-5 h-5" />
+    return <Briefcase className="w-5 h-5" />
   }
 
   return (

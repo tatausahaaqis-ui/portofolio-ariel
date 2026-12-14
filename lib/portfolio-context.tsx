@@ -1,6 +1,7 @@
 "use client"
 
 import { createContext, useContext, useState, useEffect, type ReactNode } from "react"
+import { FloatingContactWidget } from "@/components/floating-contact-widget"
 
 type Language = "id" | "en"
 type Theme = "light" | "dark"
@@ -62,8 +63,8 @@ const defaultData: PortfolioData = {
     en: "IT Professional & Full-Stack Developer"
   },
   status: {
-    id: "Software Developer • Guru Multimedia • Mahasiswa IT Aktif",
-    en: "Software Developer • Multimedia Teacher • Active IT Student"
+    id: "Software Developer & Guru Multimedia • Mahasiswa IT Aktif",
+    en: "Software Developer & Multimedia Teacher • Active IT Student"
   },
   profileImage: "https://images.weserv.nl/?url=drive.google.com/uc?id=1us8k56NN_QOe-3q8RLN0NfvRysVISlJD",
   cvLink: "https://drive.google.com/file/d/15Tkh6t2Oqe-wNhfUVP3iuA4QAzNdVrRn/view?usp=drive_link",
@@ -89,20 +90,20 @@ const defaultData: PortfolioData = {
         en: "Software Developer"
       },
       description: {
-        id: "Yayasan Am Badar. Mendukung transformasi digital serta kelancaran adopsi teknologi oleh guru dan karyawan.",
-        en: "Yayasan Am Badar. Supporting digital transformation and technology adoption for teachers and staff."
+        id: "Yayasan Am Badar (Masa Jabatan 26 Juni 2026 – 25 Juni 2028). Transformasi digital & pengembangan sistem.",
+        en: "Yayasan Am Badar (Term: June 26, 2026 – June 25, 2028). Digital transformation & systems development."
       }
     },
     {
       id: "1",
       period: "2026 - Present",
       title: {
-        id: "Guru Multimedia",
-        en: "Multimedia Teacher"
-      },
-      description: {
         id: "SMP Al-AqSyar Islamic School Bogor",
         en: "SMP Al-AqSyar Islamic School Bogor"
+      },
+      description: {
+        id: "Guru Multimedia",
+        en: "Multimedia Teacher"
       }
     },
     {
@@ -409,6 +410,7 @@ export function PortfolioProvider({ children }: { children: ReactNode }) {
       }}
     >
       {children}
+      <FloatingContactWidget />
     </PortfolioContext.Provider>
   )
 }
