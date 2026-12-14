@@ -37,7 +37,7 @@ export function FloatingCodeBg() {
             left: item.left,
             animationDelay: item.delay,
           }}
-          className={`absolute font-mono font-semibold ${item.size} ${item.anim} text-emerald-600/20 dark:text-[#39ff14]/15 drop-shadow-sm`}
+          className={`code-symbol absolute font-mono font-semibold ${item.size} ${item.anim}`}
         >
           {item.text}
         </span>

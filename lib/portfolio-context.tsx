@@ -297,6 +297,10 @@ const PortfolioContext = createContext<PortfolioContextType | null>(null)
 
 const ADMIN_PASSWORD = "adminzibran"
 
+// Bump this whenever defaultData changes so stale browser copies are replaced.
+const DATA_STORAGE_KEY = "portfolio-data-v2"
+const LEGACY_DATA_KEYS = ["portfolio-data"]
+
 export function PortfolioProvider({ children }: { children: ReactNode }) {
   const [language, setLanguage] = useState<Language>("id")
   const [theme, setTheme] = useState<Theme>("light")
@@ -309,12 +313,19 @@ export function PortfolioProvider({ children }: { children: ReactNode }) {
     // Load from localStorage
     const savedLang = localStorage.getItem("portfolio-language") as Language
     const savedTheme = localStorage.getItem("portfolio-theme") as Theme
-    const savedData = localStorage.getItem("portfolio-data")
+    LEGACY_DATA_KEYS.forEach((key) => localStorage.removeItem(key))
+    const savedData = localStorage.getItem(DATA_STORAGE_KEY)
     const savedAdmin = localStorage.getItem("portfolio-admin")
 
     if (savedLang) setLanguage(savedLang)
     if (savedTheme) setTheme(savedTheme)
-    if (savedData) setData(JSON.parse(savedData))
+    if (savedData) {
+      try {
+        setData({ ...defaultData, ...JSON.parse(savedData) })
+      } catch {
+        localStorage.removeItem(DATA_STORAGE_KEY)
+      }
+    }
     if (savedAdmin === "true") setIsAdmin(true)
   }, [])
 
@@ -335,7 +346,7 @@ export function PortfolioProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     if (!mounted) return
-    localStorage.setItem("portfolio-data", JSON.stringify(data))
+    localStorage.setItem(DATA_STORAGE_KEY, JSON.stringify(data))
   }, [data, mounted])
 
   const updateData = (newData: Partial<PortfolioData>) => {

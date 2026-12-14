@@ -3,7 +3,7 @@
 import { useState } from "react"
 import Link from "next/link"
 import { usePortfolio } from "@/lib/portfolio-context"
-import { Moon, Sun, Globe, Terminal, Menu, X } from "lucide-react"
+import { Moon, Sun, Globe, Menu, X } from "lucide-react"
 import { LoginModal } from "./login-modal"
 
 export function Navbar() {
@@ -25,9 +25,10 @@ export function Navbar() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-2 text-primary font-mono text-sm font-medium">
-              <Terminal className="w-5 h-5" />
-              <span className="hidden sm:inline">MKZ</span>
+            <Link href="/" className="flex items-center gap-2.5" aria-label="MKZ - Beranda">
+              <span className="flex items-center justify-center h-9 px-2 rounded-lg bg-[#0b0f14] border border-[#39ff14]/30 shadow-[0_0_12px_rgba(57,255,20,0.25)]">
+                <img src="/logo-mkz.png" alt="Logo MKZ" width={40} height={24} className="h-6 w-auto" />
+              </span>
             </Link>
 
             {/* Desktop Navigation */}

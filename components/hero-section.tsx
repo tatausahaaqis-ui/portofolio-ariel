@@ -104,13 +104,28 @@ export function HeroSection() {
               <div className="absolute inset-0 rounded-full bg-primary/20 blur-3xl" />
               
               {/* Image Container */}
-              <div className="relative w-64 h-64 sm:w-80 sm:h-80 rounded-full overflow-hidden border-2 border-primary/30 shadow-2xl">
+              <div className="glitch-photo relative w-64 h-64 sm:w-80 sm:h-80 rounded-full overflow-hidden border-2 border-[#39ff14]/40 shadow-2xl">
                 <img
                   src={getDirectImageUrl(data.profileImage)}
                   alt={data.name}
-                  className="w-full h-full object-cover"
+                  className="glitch-base w-full h-full object-cover"
                   crossOrigin="anonymous"
                 />
+                <img
+                  src={getDirectImageUrl(data.profileImage)}
+                  alt=""
+                  aria-hidden="true"
+                  className="glitch-layer glitch-layer-1"
+                  crossOrigin="anonymous"
+                />
+                <img
+                  src={getDirectImageUrl(data.profileImage)}
+                  alt=""
+                  aria-hidden="true"
+                  className="glitch-layer glitch-layer-2"
+                  crossOrigin="anonymous"
+                />
+                <div className="glitch-scanlines" aria-hidden="true" />
                 {/* Overlay gradient */}
                 <div className="absolute inset-0 bg-gradient-to-t from-background/50 to-transparent" />
               </div>
