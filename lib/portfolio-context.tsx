@@ -131,18 +131,6 @@ const defaultData: PortfolioData = {
       }
     },
     {
-      id: "4",
-      period: "2020 - 2023",
-      title: {
-        id: "SMK Al-Aqsyar",
-        en: "SMK Al-Aqsyar"
-      },
-      description: {
-        id: "Jurusan TKJ. Ketua OSIS (2021-2022). Pemain Futsal & Basket.",
-        en: "Computer Network Engineering. Student Council President (2021-2022). Futsal & Basketball player."
-      }
-    },
-    {
       id: "5",
       period: "2022",
       title: {
@@ -311,8 +299,8 @@ const PortfolioContext = createContext<PortfolioContextType | null>(null)
 const ADMIN_PASSWORD = "adminzibran"
 
 // Bump this whenever defaultData changes so stale browser copies are replaced.
-const DATA_STORAGE_KEY = "portfolio-data-v3"
-const LEGACY_DATA_KEYS = ["portfolio-data", "portfolio-data-v2"]
+const DATA_STORAGE_KEY = "portfolio-data-v4"
+const LEGACY_DATA_KEYS = ["portfolio-data", "portfolio-data-v2", "portfolio-data-v3"]
 
 export function PortfolioProvider({ children }: { children: ReactNode }) {
   const [language, setLanguage] = useState<Language>("id")
