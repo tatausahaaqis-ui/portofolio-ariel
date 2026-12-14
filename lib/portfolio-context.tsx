@@ -83,39 +83,15 @@ const defaultData: PortfolioData = {
   },
   timeline: [
     {
-      id: "0",
-      period: "2026 - Present",
+      id: "5",
+      period: "2022",
       title: {
-        id: "Software Developer",
-        en: "Software Developer"
+        id: "PT Ciomas Adisatwa (Japfa Group)",
+        en: "PT Ciomas Adisatwa (Japfa Group)"
       },
       description: {
-        id: "Yayasan Am Badar (Masa Jabatan 26 Juni 2026 – 25 Juni 2028). Transformasi digital & pengembangan sistem.",
-        en: "Yayasan Am Badar (Term: June 26, 2026 – June 25, 2028). Digital transformation & systems development."
-      }
-    },
-    {
-      id: "1",
-      period: "2026 - Present",
-      title: {
-        id: "SMP Al-AqSyar Islamic School Bogor",
-        en: "SMP Al-AqSyar Islamic School Bogor"
-      },
-      description: {
-        id: "Guru Multimedia",
-        en: "Multimedia Teacher"
-      }
-    },
-    {
-      id: "2",
-      period: "2024 - Present",
-      title: {
-        id: "Universitas Pamulang",
-        en: "Pamulang University"
-      },
-      description: {
-        id: "S1 Teknik Informatika. Ketua Kelas Aktif.",
-        en: "Bachelor of Informatics Engineering. Active Class Chairman."
+        id: "Marketing Intern / PKL (2 Bulan)",
+        en: "Marketing Intern (2 Months)"
       }
     },
     {
@@ -131,15 +107,39 @@ const defaultData: PortfolioData = {
       }
     },
     {
-      id: "5",
-      period: "2022",
+      id: "2",
+      period: "2024 - Present",
       title: {
-        id: "PT Ciomas Adisatwa (Japfa Group)",
-        en: "PT Ciomas Adisatwa (Japfa Group)"
+        id: "Universitas Pamulang",
+        en: "Pamulang University"
       },
       description: {
-        id: "Marketing Intern / PKL (2 Bulan)",
-        en: "Marketing Intern (2 Months)"
+        id: "S1 Teknik Informatika. Ketua Kelas Aktif.",
+        en: "Bachelor of Informatics Engineering. Active Class Chairman."
+      }
+    },
+    {
+      id: "1",
+      period: "2026 - Present",
+      title: {
+        id: "SMP Al-AqSyar Islamic School Bogor",
+        en: "SMP Al-AqSyar Islamic School Bogor"
+      },
+      description: {
+        id: "Guru Multimedia",
+        en: "Multimedia Teacher"
+      }
+    },
+    {
+      id: "0",
+      period: "2026 - Present",
+      title: {
+        id: "Software Developer",
+        en: "Software Developer"
+      },
+      description: {
+        id: "Yayasan Am Badar (Masa Jabatan 26 Juni 2026 – 25 Juni 2028). Transformasi digital & pengembangan sistem.",
+        en: "Yayasan Am Badar (Term: June 26, 2026 – June 25, 2028). Digital transformation & systems development."
       }
     }
   ],

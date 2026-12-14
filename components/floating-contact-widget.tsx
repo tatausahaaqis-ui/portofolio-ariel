@@ -1,7 +1,8 @@
 "use client"
 
 import { useState } from "react"
-import { MessageCircle, X, Mail, Phone, Music2 } from "lucide-react"
+import Link from "next/link"
+import { MessageCircle, X, Mail, Phone, Music2, Layers } from "lucide-react"
 import { usePortfolio } from "@/lib/portfolio-context"
 
 function formatWhatsAppUrl(raw: string): string {
@@ -48,33 +49,53 @@ export function FloatingContactWidget() {
   return (
     <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
       {/* Expanded social/contact icons */}
-      <div
-        className={`flex flex-col items-end gap-2.5 transition-all duration-300 ${
-          open
-            ? "opacity-100 translate-y-0 pointer-events-auto"
-            : "opacity-0 translate-y-4 pointer-events-none"
-        }`}
-      >
-        {items.map((item, idx) => (
-          <a
-            key={item.label}
-            href={item.href}
-            target={item.label === "Email" ? undefined : "_blank"}
-            rel={item.label === "Email" ? undefined : "noopener noreferrer"}
-            aria-label={item.label}
-            style={{ transitionDelay: open ? `${idx * 40}ms` : "0ms" }}
-            className="group flex items-center gap-2.5"
-          >
-            <span className="px-2.5 py-1 rounded-md text-xs font-medium glass-panel text-foreground opacity-0 group-hover:opacity-100 transition-opacity shadow-sm">
-              {item.label}
-            </span>
-            <span
-              className={`w-11 h-11 rounded-full glass-panel flex items-center justify-center ${item.color} stabilo-btn shadow-lg`}
+      {open && (
+        <div className="flex flex-col items-end gap-2.5 animate-in fade-in slide-in-from-bottom-3 duration-200">
+          {items.map((item) => (
+            <a
+              key={item.label}
+              href={item.href}
+              target={item.label === "Email" ? undefined : "_blank"}
+              rel={item.label === "Email" ? undefined : "noopener noreferrer"}
+              aria-label={item.label}
+              className="group flex items-center gap-2.5"
             >
-              {item.icon}
+              <span className="px-2.5 py-1 rounded-md text-xs font-medium glass-panel text-foreground opacity-0 group-hover:opacity-100 transition-opacity shadow-sm">
+                {item.label}
+              </span>
+              <span
+                className={`w-11 h-11 rounded-full glass-panel flex items-center justify-center ${item.color} stabilo-btn shadow-lg`}
+              >
+                {item.icon}
+              </span>
+            </a>
+          ))}
+        </div>
+      )}
+
+      {/* Floating Showcase Button with animated highlight label */}
+      <div className="flex items-center gap-2.5">
+        {!open && (
+          <Link
+            href="/showcase"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full glass-panel border border-[#39ff14]/50 text-xs font-medium text-foreground shadow-md stabilo-btn"
+          >
+            <span>
+              {language === "id" ? "Lihat projek saya disini" : "View my projects here"}
             </span>
-          </a>
-        ))}
+            <span className="animate-nudge-x" aria-hidden="true">
+              👉
+            </span>
+          </Link>
+        )}
+        <Link
+          href="/showcase"
+          aria-label="Showcase"
+          title="Showcase"
+          className="w-12 h-12 rounded-full glass-panel border border-[#39ff14]/45 text-foreground flex items-center justify-center shadow-lg stabilo-btn"
+        >
+          <Layers className="w-5 h-5" />
+        </Link>
       </div>
 
       {/* Main Floating Message Button */}

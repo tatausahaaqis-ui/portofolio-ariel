@@ -408,7 +408,23 @@
   .glitch-photo .glitch-base,
   .glitch-photo .glitch-layer,
   .glitch-photo .glitch-scanlines,
-  .code-symbol {
+  .code-symbol,
+  .animate-nudge-x {
     animation: none !important;
   }
+}
+
+/* Horizontal left-right hand pointer animation */
+@keyframes nudge-x {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(5px);
+  }
+}
+
+.animate-nudge-x {
+  display: inline-block;
+  animation: nudge-x 1.1s ease-in-out infinite;
 }
