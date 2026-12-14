@@ -1,8 +1,7 @@
 "use client"
 
-import Link from "next/link"
 import { usePortfolio } from "@/lib/portfolio-context"
-import { Check, MessageCircle, Sparkles, Store, Globe, Cpu, ArrowRight } from "lucide-react"
+import { Check, MessageCircle, Sparkles, Store, Globe, Cpu } from "lucide-react"
 
 function formatWhatsAppNumber(raw: string): string {
   const digits = raw.replace(/[^0-9]/g, "")
@@ -197,32 +196,6 @@ export function ServicesSection() {
               </div>
             )
           })}
-        </div>
-
-        {/* Free Tools Banner */}
-        <div className="mt-12 rounded-xl bg-card border border-border p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 card-glow">
-          <div>
-            <p className="text-xs font-mono text-accent uppercase tracking-wider mb-1">
-              {language === "id" ? "Alat Bantu Gratis" : "Free Utilities"}
-            </p>
-            <h3 className="text-lg font-semibold text-foreground">
-              {language === "id"
-                ? "Butuh hitung harga jual Shopee/TikTok atau bikin link WA?"
-                : "Need a marketplace pricing calculator or WhatsApp link generator?"}
-            </h3>
-            <p className="text-sm text-muted-foreground">
-              {language === "id"
-                ? "Gunakan tools gratis untuk pelaku UMKM dan seller online tanpa perlu login."
-                : "Use our free tools for UMKM and online sellers without signing up."}
-            </p>
-          </div>
-          <Link
-            href="/showcase#tools"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-primary text-primary-foreground text-sm font-medium whitespace-nowrap stabilo-btn"
-          >
-            {language === "id" ? "Buka Tools Gratis" : "Open Free Tools"}
-            <ArrowRight className="w-4 h-4" />
-          </Link>
         </div>
       </div>
     </section>
